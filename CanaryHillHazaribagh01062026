@@ -1,0 +1,17 @@
+MAKE CLUSTER OF RATING CANARY HILL
+INITIALIZE FOR EACH CLUSTER 2003-2012 I=45
+WHILE(I=No_of_Hyena)OR
+(Hyena Recommended the same item as the previous 2012-2026)
+No_recommended evidence based the same item as the previous 15 To 0(1-06-2026);
+i=i+1;
+Choose the appropriate cluster;
+Produce a recommendation;
+Update evidence of the cluster used;Downhill
+END WHILE
+SELECT THE BEST CLUSTER AND PRODUCE THE TOP N-RECOMMENDATION
+Ifq1<@
+Loop
+If q2<pi
+End Loop
+Else
+Choose Cluster with Maximum Pi
